@@ -47,7 +47,8 @@ svg .pre line{stroke:var(--pre);stroke-width:2}svg .pre circle{fill:var(--pre)}s
 .in{max-width:900px;margin:0 auto;padding:0 26px}.intro{font-size:24px;line-height:1.42;padding-top:44px}.intro p{max-width:29em}
 section{margin-top:80px}h2{font-size:32px;line-height:1.15;font-weight:700;letter-spacing:-.6px;margin-bottom:10px}
 .work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}.job>div{max-width:64ch}.proj>p{max-width:62ch}
-.wide{margin-top:88px}.wide img{height:min(56vh,520px);object-fit:cover;object-position:50% 60%}
+/* wide screens: keep the peak just below the name */
+@media(min-width:900px) and (min-aspect-ratio:1/1){.hero img{object-position:50% calc(205px - 26.7vw)}}
 .photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;margin:14px 0 16px}.photos img{aspect-ratio:4/3;object-fit:cover}.photos span{display:block;margin-top:6px}
 @media(max-width:700px){.hero{height:46vh;min-height:340px}.hero .in{padding-top:62px}h1{font-size:52px;letter-spacing:-1.5px}.intro{font-size:20px;padding-top:36px}section{margin-top:56px}.work{grid-template-columns:minmax(0,1fr)}.photos{grid-template-columns:minmax(0,1fr);gap:20px}}
 </style>
